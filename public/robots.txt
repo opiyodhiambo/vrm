@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.vrmengineering.co.ke/sitemap.xml
+Sitemap: https://vrmengineeringsolutions.co.ke/sitemap.xml

@@ -3,7 +3,7 @@
 import { writeFileSync } from 'node:fs'
 import { services as staticServices, projects as staticProjects } from '../src/data/site.js'
 
-const SITE = 'https://www.vrmengineering.co.ke'
+const SITE = 'https://vrmengineeringsolutions.co.ke'
 const projectId = (process.env.VITE_SANITY_PROJECT_ID || 'bbl7h451').trim()
 const dataset = (process.env.VITE_SANITY_DATASET || 'production').trim()
 

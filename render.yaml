@@ -15,7 +15,7 @@ services:
         source: /*
         destination: /index.html
 
-  # Admin CMS: Sanity Studio at https://cms.vrmengineering.co.ke
+  # Admin CMS: Sanity Studio at https://cms.vrmengineeringsolutions.co.ke
   - type: web
     name: vrmengineering-cms
     runtime: static

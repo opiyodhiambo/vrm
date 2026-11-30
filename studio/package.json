@@ -8,7 +8,7 @@
     "dev": "sanity dev",
     "start": "sanity start",
     "build": "sanity build",
-    "deploy:external": "sanity deploy --external --url https://cms.vrmengineering.co.ke",
+    "deploy:external": "sanity deploy --external --url https://cms.vrmengineeringsolutions.co.ke",
     "import": "node --env-file=.env scripts/import.mjs",
     "clear": "node --env-file=.env scripts/clear.mjs"
   },

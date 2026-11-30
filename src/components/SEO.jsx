@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 
 // Same idea as the Wise Waste SEO component, without react-helmet: each page declares its own
 // title, description and canonical URL and this writes them into <head> (Google renders JS).
-export const SITE_URL = 'https://www.vrmengineering.co.ke'
+export const SITE_URL = 'https://vrmengineeringsolutions.co.ke'
 const DEFAULT_IMAGE = '/images/logo.png'
 
 function setMeta(attr, key, content) {
