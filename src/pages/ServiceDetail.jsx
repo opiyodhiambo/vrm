@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { useContent } from '../lib/content.jsx'
 import { PageHeader, CTA, ProjectCard } from '../components/ui.jsx'
 import NotFound from './NotFound.jsx'
+import SEO from '../components/SEO.jsx'
 
 export default function ServiceDetail() {
   const { services, projects } = useContent()
@@ -10,6 +11,7 @@ export default function ServiceDetail() {
   if (!s) return <NotFound />
   return (
     <>
+      <SEO title={`${s.title} | VRM Engineering Solutions Ltd`} description={s.summary || `${s.title} by VRM Engineering Solutions Ltd, Nairobi, Kenya.`} canonical={`/services/${s.slug}`} />
       <PageHeader title={s.title} intro={s.summary} crumbs={[{ label: 'Services', to: '/services' }]} />
       <section className="section">
         <div className="container split">

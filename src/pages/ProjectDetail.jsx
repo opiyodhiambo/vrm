@@ -10,6 +10,7 @@ import NotFound from './NotFound.jsx'
 //   layout:   [{ name: 'Type A', beds: 2, baths: 2, area: '95 m²', count: 12 }, ...]   (residential)
 //   value:    'KES 48.2M' (shown as the cost estimate)
 const TBC = <span className="pd__tbc">To be confirmed</span>
+import SEO from '../components/SEO.jsx'
 
 export default function ProjectDetail() {
   const { projects } = useContent()
@@ -35,6 +36,7 @@ export default function ProjectDetail() {
 
   return (
     <>
+      <SEO title={`${p.name} | VRM Engineering Solutions Ltd`} description={[p.description, p.location].filter(Boolean).join(' — ') || p.name} canonical={`/projects/${p.slug}`} image={p.images?.[0]} />
       <PageHeader scene="project" compact title={p.name} intro={p.description} crumbs={[{ label: 'Projects', to: '/projects' }]} />
       <section className="section pd">
         <div className="container pd__split">

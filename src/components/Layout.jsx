@@ -4,8 +4,9 @@ import { company, nav } from '../data/site.js'
 import { useContent } from '../lib/content.jsx'
 import Icon from './Icon.jsx'
 
+const socials = [['facebook', 'Facebook', 'https://www.facebook.com/p/Vrm-Engineering-Solutions-ltd-61594543762259/'], ['x', 'X'], ['instagram', 'Instagram'], ['linkedin', 'LinkedIn']]
+
 function TopBar() {
-  const socials = [['facebook', 'Facebook'], ['x', 'X'], ['instagram', 'Instagram'], ['linkedin', 'LinkedIn']]
   return (
     <div className="topbar">
       <div className="container topbar__inner">
@@ -32,9 +33,11 @@ function TopBar() {
             </strong>
           </span>
         </div>
-        {/* Social icons are placeholders until the accounts exist: deliberately not links. */}
+        {/* Only icons with a URL are links; the rest are placeholders until those accounts exist. */}
         <div className="topbar__social">
-          {socials.map(([icon, label]) => <span key={icon} title={label} aria-hidden="true"><Icon name={icon} /></span>)}
+          {socials.map(([icon, label, href]) => href
+            ? <a key={icon} href={href} title={label} aria-label={label} target="_blank" rel="noopener noreferrer"><Icon name={icon} /></a>
+            : <span key={icon} title={label} aria-hidden="true"><Icon name={icon} /></span>)}
         </div>
       </div>
     </div>
@@ -135,6 +138,11 @@ function Footer() {
           <div className="footer__logo"><img src="/images/logo.png" alt={company.name} /></div>
           <p>{company.tagline}. {company.incorporation}.</p>
           <p>{company.location}<br />{company.phones.join(' · ')}<br />{company.email}</p>
+          <div className="footer__social">
+            {socials.filter(([, , href]) => href).map(([icon, label, href]) => (
+              <a key={icon} href={href} title={label} aria-label={label} target="_blank" rel="noopener noreferrer"><Icon name={icon} /></a>
+            ))}
+          </div>
         </div>
         {sitemap.map((col) => (
           <div key={col.heading}>

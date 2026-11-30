@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { company } from '../data/site.js'
 import { useContent } from '../lib/content.jsx'
+import SEO from '../components/SEO.jsx'
 
 export default function Contact() {
   const { services } = useContent()
@@ -16,6 +17,8 @@ export default function Contact() {
     { label: 'Location', body: <p>{company.location}</p> },
   ]
   return (
+    <>
+    <SEO title="Contact Us | VRM Engineering Solutions Ltd" description="Request a quote or talk to our engineers. VRM Engineering Solutions, Nairobi, Kenya." canonical="/contact" />
     <section className="contact">
       <div className="container">
         <div className="contact__head">
@@ -63,5 +66,6 @@ export default function Contact() {
         </div>
       </div>
     </section>
+    </>
   )
 }

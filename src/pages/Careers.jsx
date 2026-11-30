@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom'
 import { PageHeader } from '../components/ui.jsx'
 import { company } from '../data/site.js'
+import SEO from '../components/SEO.jsx'
 
 export default function Careers() {
   return (
     <>
+      <SEO title="Careers | VRM Engineering Solutions Ltd" description="Join an engineering team that invests in training, diversity and belonging. See careers at VRM Engineering Solutions." canonical="/careers" />
       <PageHeader scene="careers" title="Careers" crumbs={[{ label: 'About', to: '/about' }]}
         intro="Training, diversity in recruitment and a sense of belonging — we invest in our people." />
       <section className="section">

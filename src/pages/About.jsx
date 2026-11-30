@@ -1,10 +1,12 @@
 import { company, values, pillars, accreditations } from '../data/site.js'
 import { PageHeader, SectionHead, CTA, Typewriter, LogoMarquee } from '../components/ui.jsx'
 import Icon from '../components/Icon.jsx'
+import SEO from '../components/SEO.jsx'
 
 export default function About() {
   return (
     <>
+      <SEO title="About Us | VRM Engineering Solutions Ltd" description="Over a decade of experience delivering engineering, design and construction services to private and government clients in Kenya and abroad." canonical="/about" />
       <PageHeader 
         scene="about" 
         title="Trusted. Experienced. Committed." 

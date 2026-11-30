@@ -7,6 +7,7 @@ import Icon from '../components/Icon.jsx'
 const ROW = 64          // height of an inactive row in the wheel (px)
 const ACTIVE_H = 172    // approximate height of the active row (title + one sentence)
 const HEADER = 76       // sticky site header height
+import SEO from '../components/SEO.jsx'
 
 export default function Services() {
   const { services, stages } = useContent()
@@ -53,6 +54,7 @@ export default function Services() {
   const cur = list[Math.min(active, n - 1)].s
   return (
     <>
+      <SEO title="Engineering, Design & Construction Services | VRM Engineering" description="Architectural design, structural, civil and MEP engineering, quantity surveying, project management and construction services in Kenya." canonical="/services" />
       <PageHeader
         scene="services"
         title="Integrated Consultancy, Design & Construction Services"

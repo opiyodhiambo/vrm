@@ -25,6 +25,7 @@ function MachineOnView() {
     </div>
   )
 }
+import SEO from '../components/SEO.jsx'
 
 export default function Home() {
   const { services, projects, stages } = useContent()
@@ -40,6 +41,7 @@ export default function Home() {
 
   return (
     <>
+      <SEO title="VRM Engineering Solutions Ltd | Engineering, Architecture & Construction in Kenya" description="Civil and structural engineering, architecture, MEP, environmental and construction services in Nairobi, Kenya. Design. Plan. Build. We deliver." canonical="/" />
       <section className="hero" onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)} onFocus={() => setHover(true)} onBlur={() => setHover(false)}>
         {heroSlides.map((src, i) => (
           <div key={src} className={`hero__bg${i === slide ? ' is-active' : ''}`} style={{ backgroundImage: `url(${src})` }} />

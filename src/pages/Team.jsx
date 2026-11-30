@@ -37,10 +37,12 @@ function PinBoard({ children }) {
     </div>
   )
 }
+import SEO from '../components/SEO.jsx'
 
 export default function Team() {
   return (
     <>
+      <SEO title="Our Team | VRM Engineering Solutions Ltd" description="Architects, engineers, environmental specialists and project managers delivering projects across Kenya." canonical="/team" />
       <PageHeader scene="team" title="Our Team" crumbs={[{ label: 'About', to: '/about' }]}
         intro="Architects, engineers, environmental specialists and construction project managers — backed by finance, administration and an extended network of associates." />
       <section className="section section--navy pins">

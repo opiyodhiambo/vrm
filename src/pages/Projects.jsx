@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useContent } from '../lib/content.jsx'
 import { Link } from 'react-router-dom'
 import { PageHeader, CTA } from '../components/ui.jsx'
+import SEO from '../components/SEO.jsx'
 
 export default function Projects() {
   const { projects } = useContent()
@@ -10,6 +11,7 @@ export default function Projects() {
   const list = filter === 'All' ? projects : projects.filter((p) => p.type === filter)
   return (
     <>
+      <SEO title="Our Projects | VRM Engineering Solutions Ltd" description="Residential apartments, homes, hospitality and industrial projects delivered across Nairobi and surrounding counties." canonical="/projects" />
       <PageHeader scene="projects" title="Our Projects" intro="Residential apartments, homes, hospitality and industrial work across Nairobi and surrounding counties." />
       <section className="section">
         <div className="container">

@@ -70,7 +70,9 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-3px); border-co
 a.topbar__item:hover strong, .topbar__item strong a:hover { text-decoration: underline; }
 .topbar__sep { width: 1px; height: .8rem; background: rgba(255,255,255,.2); }
 .topbar__social { display: flex; align-items: center; gap: .9rem; flex: none; }
-.topbar__social span { display: inline-flex; color: var(--gold-400); cursor: default; }
+.topbar__social span, .topbar__social a { display: inline-flex; color: var(--gold-400); }
+.topbar__social span { cursor: default; }
+.topbar__social a:hover { color: #fff; }
 .topbar__social svg { width: 1.05rem; height: 1.05rem; }
 @media (max-width: 1100px) {
   .topbar__label, .topbar__sep { display: none; }
@@ -1107,3 +1109,8 @@ a.topbar__item:hover strong, .topbar__item strong a:hover { text-decoration: und
 
 /* Services on phones: the sheet fills the bottom-right and the page already offers Call and Request this service, so hide the floating WhatsApp button there */
 @media (max-width: 900px) { .wa-float--lift { display: none; } }
+
+.footer__social { display: flex; gap: .9rem; margin-top: 1rem; }
+.footer__social a { display: inline-flex; color: var(--gold-400); }
+.footer__social a:hover { color: #fff; }
+.footer__social svg { width: 1.25rem; height: 1.25rem; }
